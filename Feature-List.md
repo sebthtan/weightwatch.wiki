@@ -1,4 +1,4 @@
-# Feature List
+# MVP
 
 ### 1. Create/read/update/delete workouts and save
 
