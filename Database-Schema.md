@@ -7,7 +7,7 @@
 | hashed_password | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-* unique constraint on `email`
+* unique constraint on `email` and `username`
 * SQLAlchemy has many `Workouts` association
 * SQLAlchemy has many `Entries` association
 
