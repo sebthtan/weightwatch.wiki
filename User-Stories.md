@@ -157,13 +157,22 @@
 #### As a logged-in user, I want to be able to track my weight and max lifts.
 
 ### Questions
+- Which exercises will users be able to track progression of?
+   - Users will be able to track progression of their max bench press, deadlift, and squat weight
+   - Users will also be able to track their body weight progression
+- How will the progression be displayed?
+   - Weight progression will be displayed on a line graph (x-axis: dates, y-axis: weight in lbs)
+- Will users be able to add/edit/delete individual data points on their progression graphs?
+   - Users will be able to perform all CRUD operations on their graphs at the `/` route
+- Will there be a max number of entries that users may add to their progression graphs?
+   - There will not be a max number of entries
 
 ### Acceptance Criteria
 1. Given that I'm a logged-in user and
     - When I navigate to the `/` route
     - Then I will see a graph displaying my weight progression
 2. When I click an `Add` button on the graph
-    - Then a modal will open to reveal a form that will add an additional data point to the graph
+    - Then a modal will open to reveal a form that will add an additional data point to the graph (with current date)
 3. When I click a data point on the graph
     - Then the same modal will open to allow users to edit or delete that specific data point
 4. When I click on a 'Bench Press' button
