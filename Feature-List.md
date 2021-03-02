@@ -1,12 +1,14 @@
 # MVP
 
-### 1. Create/read/update/delete workouts and save
+### 1. Create/read/update/delete workouts
 
-### 2. Track and display main compound lifts/bodyweight
+### 2. Save workouts
 
-### 3. Search for any created workout
+### 3. Track and display main compound lifts/bodyweight
 
-### 4. Complete workouts and dynamically increase weight
+### 4. Search for any created workout
+
+### Bonus: Complete workouts and dynamically increase weight
 
 ### Bonus: Week-by-week schedule with planned workouts
 
